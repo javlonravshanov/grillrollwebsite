@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Блог · Grill &amp; Roll</title>
+<meta content="Історії, рецепти та новини від Grill &amp; Roll, вул. Вольська, 165, Варшава. Незабаром." name="description"/>
+<link href="../images/logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--red:#992122;--ink:#1f1616;--mute:#76675f;--sf:#f7f4f0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-synthesis:none}
+body{background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px max(20px,5vw);border-bottom:1px solid #ece6de}
+header img{height:48px;width:auto}
+.back{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.back svg{transform:rotate(180deg)}
+main{flex:1;display:grid;place-items:center;padding:60px 20px;text-align:center;background:radial-gradient(60% 50% at 50% 40%,#fbefec,#fff 70%)}
+main img{width:84px;margin:0 auto 18px}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:6px 14px;border-radius:99px;margin-bottom:18px}
+h1{font:400 clamp(40px,6.5vw,84px)/1.12 "Playfair Display",Georgia,serif;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--red);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}
+p{color:var(--mute);font-size:18px;max-width:46ch;margin:14px auto 28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;background:var(--red);color:#fff;font-weight:600}
+footer{background:var(--red);color:#fbe1dd;padding:20px max(20px,5vw);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.fl{display:flex;gap:18px}
+footer a{display:inline-flex;align-items:center;gap:7px;color:#fff;font-weight:600}footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header><a aria-label="Grill and Roll – головна сторінка" href="index.html"><img alt="Grill and Roll" src="../images/logo.svg"/></a><a class="back" href="index.html"><svg aria-hidden="true" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="15"><path d="M5 12h14M13 6l6 6-6 6"></path></svg> На головну</a></header>
+<main><div>
+<img alt="" src="../images/lebanon-heart.png"/>
+<span class="tag">Незабаром</span>
+<h1><em>Блог</em> Grill &amp; Roll</h1>
+<p>Історії з нашої кухні, ліванські кулінарні традиції та новини з Вольської, 165. Уже готуємо.</p>
+<a class="btn" href="index.html#menu">Переглянути меню <svg aria-hidden="true" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="15"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div></main>
+<footer><nav class="fl"><a href="privacy.html">Політика конфіденційності</a><a href="cookies.html">Політика cookie</a></nav><a href="https://www.linkedin.com/in/javlonravshanov/" rel="noopener" target="_blank">Зроблено з <svg aria-label="любов’ю" fill="#e0262b" height="15" viewbox="0 0 24 24" width="15"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 5.3 3 1.7-1.9 3.2-3 5.3-3 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"></path></svg> – Javlon Ravshanov</a></footer>
+<style>
+.ck{position:fixed;left:20px;bottom:20px;z-index:300;width:min(420px,calc(100% - 40px));background:#fff;color:#1f1616;border:1px solid #ece6de;border-radius:20px;padding:22px 22px 18px;box-shadow:0 30px 70px -30px rgba(31,22,22,.45);font:14.5px/1.55 Inter,system-ui,sans-serif;transform:translateY(calc(100% + 40px));opacity:0;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .4s;pointer-events:none}
+.ck.on{transform:none;opacity:1;pointer-events:auto}
+.ck h4{font:400 22px/1.2 "Playfair Display",Georgia,serif;margin:0 0 6px}
+.ck p{color:#76675f;margin:0}
+.ck p a{color:#992122;font-weight:600;text-decoration:none}.ck p a:hover{text-decoration:underline}
+.ckset{display:grid;gap:2px;margin:14px 0 0;max-height:0;overflow:hidden;transition:max-height .45s}
+.ck.more .ckset{max-height:320px}
+.ckrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 0;border-top:1px solid #ece6de}
+.ckrow b{display:block;font-weight:600;font-size:14px}.ckrow small{display:block;color:#76675f;font-size:12.5px;line-height:1.4}
+.sw{position:relative;flex:none;width:44px;height:26px;border-radius:99px;background:#ddd3c9;transition:background .25s;cursor:pointer;border:0;padding:0}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .25s}
+.sw[aria-checked=true]{background:#2f7d4f}.sw[aria-checked=true]::after{transform:translateX(18px)}
+.sw:disabled{opacity:.55;cursor:default}
+.ckb{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.ckb button{flex:1;min-height:44px;padding:0 14px;border-radius:12px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;border:0;white-space:nowrap}
+.ckb .a{background:#992122;color:#fff}.ckb .a:hover{background:#7c191a}
+.ckb .r{background:#f7f4f0;color:#1f1616}.ckb .r:hover{background:#ece6de}
+.ckb .c{flex:0 0 100%;background:none;color:#76675f;min-height:32px;text-decoration:underline;text-underline-offset:3px}
+.ck.more .ckb .c{display:none}.ckb .s{display:none}.ck.more .ckb .s{display:block;background:#1f1616;color:#fff}.ck.more .ckb .a{display:none}
+.mapoff{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:repeating-linear-gradient(45deg,#f1ede7 0 14px,#f6f3ee 14px 28px);color:#76675f;font:14.5px/1.5 Inter,system-ui,sans-serif}
+.mapoff div{max-width:300px;margin-left:clamp(0px,30vw,380px)}
+.mapoff b{display:block;color:#1f1616;font:400 22px/1.25 "Playfair Display",Georgia,serif;margin-bottom:6px}
+.mapoff button{margin-top:14px;min-height:44px;padding:0 18px;border-radius:12px;background:#1f1616;color:#fff;font:600 14px Inter,system-ui,sans-serif;border:0;cursor:pointer}
+@media (max-width:860px){.mapoff div{margin-left:0}}
+@media (max-width:520px){.ck{left:12px;bottom:12px;width:calc(100% - 24px);padding:18px 18px 14px}}
+</style>
+<div aria-label="Згода на файли cookie" aria-live="polite" class="ck" id="ck" role="dialog">
+<h4>Ми використовуємо файли cookie</h4>
+<p>Лише ті, що потрібні для роботи сайту. З вашої згоди ми також завантажимо Google Карти, щоб показати, де ми знаходимося. <a href="cookies.html">Політика cookie</a> · <a href="privacy.html">Політика конфіденційності</a></p>
+<div class="ckset">
+<div class="ckrow"><span><b>Необхідні</b><small>Запам’ятовують ваш вибір. Завжди увімкнені.</small></span><button aria-checked="true" aria-label="Необхідні" class="sw" disabled="" role="switch"></button></div>
+<div class="ckrow"><span><b>Зовнішні медіа</b><small>Google Карти в розділі «Як нас знайти».</small></span><button aria-checked="false" aria-label="Зовнішні медіа" class="sw" data-k="maps" role="switch"></button></div>
+<div class="ckrow"><span><b>Аналітика</b><small>Поки не використовується. Вимкнено, доки ви не погодитеся.</small></span><button aria-checked="false" aria-label="Аналітика" class="sw" data-k="stats" role="switch"></button></div>
+</div>
+<div class="ckb"><button class="r" data-ck="r">Відхилити</button><button class="a" data-ck="a">Прийняти всі</button><button class="s" data-ck="s">Зберегти вибір</button><button class="c" data-ck="c">Налаштувати</button></div>
+</div>
+<script>
+(()=>{const K='gr_consent',ck=document.getElementById('ck');let c=null;
+try{c=JSON.parse(localStorage.getItem(K))}catch(e){}
+const sw=[...ck.querySelectorAll('.sw[data-k]')];
+function apply(){const m=c&&c.maps;document.querySelectorAll('iframe[data-src]').forEach(f=>{if(m&&!f.src)f.src=f.dataset.src});document.querySelectorAll('.mapoff').forEach(o=>o.hidden=!!m)}
+function save(v){c=Object.assign({v:1,t:Date.now()},v);try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}ck.classList.remove('on','more');apply()}
+function open(){sw.forEach(s=>s.setAttribute('aria-checked',!!(c&&c[s.dataset.k])));ck.classList.add('on')}
+sw.forEach(s=>s.onclick=()=>s.setAttribute('aria-checked',s.getAttribute('aria-checked')!=='true'));
+ck.addEventListener('click',e=>{const a=e.target.dataset.ck;if(!a)return;
+ if(a==='a')save({maps:true,stats:true});if(a==='r')save({maps:false,stats:false});
+ if(a==='c')ck.classList.add('more');
+ if(a==='s'){const v={};sw.forEach(s=>v[s.dataset.k]=s.getAttribute('aria-checked')==='true');save(v)}});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-cookie-settings]');if(t){e.preventDefault();ck.classList.add('more');open()}
+ const m=e.target.closest('[data-map-ok]');if(m){save(Object.assign({},c||{},{maps:true}))}});
+apply();if(!c)setTimeout(open,700)})();
+</script>
+</body>
+</html>
